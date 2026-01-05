@@ -1,0 +1,327 @@
+﻿@{
+    ViewBag.Title = "UploadFace";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Đăng ký khuôn mặt</h2>
+
+<div class="main_content">
+    <!-- ===== POPUP ĐÃ TỒN TẠI KHUÔN MẶT ===== -->
+    <div id="existFacePopup" class="popup">
+        <div class="popup-content">
+            <h3>⚠️ Khuôn mặt đã tồn tại</h3>
+            <p>
+                Tài khoản này đã đăng ký khuôn mặt trước đó.<br />
+                Bạn cần xoá dữ liệu cũ để đăng ký mới.
+            </p>
+            <button id="cancelExistBtn">Huỷ</button>
+            <button id="deleteExistBtn" style="background:#d9534f;color:white;">
+                Xoá dữ liệu cũ
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== POPUP XIN QUYỀN CAMERA ===== -->
+    <div id="cameraPermissionPopup" class="popup">
+        <div class="popup-content">
+            <h3>Cho phép sử dụng camera?</h3>
+            <p>Hệ thống sẽ chụp 3 ảnh khuôn mặt để đăng ký</p>
+            <button id="allowCameraBtn">Cho phép</button>
+            <button id="denyCameraBtn">Từ chối</button>
+        </div>
+    </div>
+
+    <!-- ===== CAMERA ===== -->
+    <div id="cameraContainer" style="display:none; margin-top:20px;">
+        <video id="video" width="420" height="320" autoplay playsinline></video>
+    </div>
+
+    <canvas id="canvas" style="display:none;"></canvas>
+
+    <button id="startBtn" style="display:none;margin-top:15px;">
+        Bắt đầu đăng ký khuôn mặt
+    </button>
+
+    <div id="status" style="margin-top:15px;font-weight:bold;"></div>
+</div>
+
+<script>
+    const existPopup = document.getElementById("existFacePopup");
+    const cameraPopup = document.getElementById("cameraPermissionPopup");
+
+    const cancelExistBtn = document.getElementById("cancelExistBtn");
+    const deleteExistBtn = document.getElementById("deleteExistBtn");
+
+    const allowBtn = document.getElementById("allowCameraBtn");
+    const denyBtn = document.getElementById("denyCameraBtn");
+
+    const video = document.getElementById("video");
+    const canvas = document.getElementById("canvas");
+    const startBtn = document.getElementById("startBtn");
+    const statusDiv = document.getElementById("status");
+    const cameraContainer = document.getElementById("cameraContainer");
+
+    let stream = null;
+    let capturedImages = [];
+
+    // ===== LOAD PAGE =====
+    document.addEventListener("DOMContentLoaded", () => {
+        existPopup.style.display = "none";
+        cameraPopup.style.display = "none";
+        cameraContainer.style.display = "none";
+        startBtn.style.display = "none";
+
+        checkEmbedding();
+    });
+
+    // ===== CHECK EMBEDDING =====
+    function checkEmbedding() {
+        $.get("/User/CheckFaceEmbedding", res => {
+            if (!res.success) {
+                statusDiv.innerText = res.message;
+                statusDiv.style.color = "red";
+                return;
+            }
+
+            if (res.hasEmbedding) {
+                existPopup.style.display = "flex";
+            } else {
+                cameraPopup.style.display = "flex";
+            }
+        });
+    }
+
+    // ===== POPUP ĐÃ TỒN TẠI =====
+    cancelExistBtn.onclick = () => {
+        window.location.href = "/Home/Index";
+    };
+
+    deleteExistBtn.onclick = () => {
+        statusDiv.innerText = "⏳ Đang xoá dữ liệu cũ...";
+        statusDiv.style.color = "black";
+
+        $.post("/User/DeleteFaceEmbedding", res => {
+            if (res.success) {
+                existPopup.style.display = "none";
+                cameraPopup.style.display = "flex";
+            } else {
+                statusDiv.innerText = res.message;
+                statusDiv.style.color = "red";
+            }
+        });
+    };
+
+    // ===== CAMERA =====
+    allowBtn.onclick = async () => {
+        cameraPopup.style.display = "none";
+        try {
+            stream = await navigator.mediaDevices.getUserMedia({ video: true });
+            video.srcObject = stream;
+            cameraContainer.style.display = "block";
+            startBtn.style.display = "inline-block";
+        } catch {
+            statusDiv.innerText = "❌ Không thể truy cập camera";
+            statusDiv.style.color = "red";
+        }
+    };
+
+    denyBtn.onclick = () => {
+        cameraPopup.style.display = "none";
+        statusDiv.innerText = "❌ Bạn đã từ chối quyền camera";
+        statusDiv.style.color = "red";
+    };
+
+    // ===== CHỤP 3 ẢNH =====
+    startBtn.onclick = () => {
+        startBtn.disabled = true;
+        statusDiv.innerText = "⏳ Đang thu thập hình ảnh...";
+        capturedImages = [];
+        captureImages(3);
+    };
+
+    function captureImages(count) {
+        let captured = 0;
+        const interval = setInterval(() => {
+            if (captured >= count) {
+                clearInterval(interval);
+                stopCamera();
+                uploadImages();
+                return;
+            }
+
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+            canvas.getContext("2d").drawImage(video, 0, 0);
+
+            canvas.toBlob(blob => {
+                capturedImages.push(blob);
+                captured++;
+            }, "image/jpeg");
+        }, 800);
+    }
+
+    function uploadImages() {
+        const formData = new FormData();
+        capturedImages.forEach((b, i) =>
+            formData.append("file", b, `face_${i + 1}.jpg`)
+        );
+
+        $.ajax({
+            url: "/User/UploadFace",
+            type: "POST",
+            data: formData,
+            processData: false,
+            contentType: false,
+            success: res => {
+                if (res.success) {
+                    statusDiv.innerText = "Đăng ký khuôn mặt thành công";
+                    statusDiv.style.color = "green";
+                    setTimeout(() => {
+                        window.location.href = "/Home/Index";
+                    }, 1000);
+
+                } else {
+                    statusDiv.innerText = res.message;
+                    statusDiv.style.color = "red";
+                }
+            },
+            error: () => {
+                statusDiv.innerText = "Lỗi khi gửi ảnh";
+                statusDiv.style.color = "red";
+            }
+        });
+    }
+
+    function stopCamera() {
+        if (stream) stream.getTracks().forEach(t => t.stop());
+    }
+</script>
+
+
+
+<style>
+.main_content{
+    margin: 0 auto;
+    height: 30pc;
+    padding-top: -20px;
+}
+/* ===== TIÊU ĐỀ ===== */
+h2 {
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* ===== POPUP CHUNG ===== */
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+/* ===== NỘI DUNG POPUP ===== */
+.popup-content {
+    background: #ffffff;
+    padding: 28px 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 380px;
+    max-width: 90%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    animation: popupFade 0.25s ease-out;
+}
+
+.popup-content h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.popup-content p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#allowCameraBtn,
+#startBtn {
+    background: #2d89ef;
+    color: white;
+}
+
+#denyCameraBtn,
+#cancelExistBtn {
+    background: #bdc3c7;
+    color: #2c3e50;
+}
+
+#deleteExistBtn {
+    background: #e74c3c;
+    color: white;
+}
+
+/* ===== CAMERA CONTAINER ===== */
+    #cameraContainer {
+        transform: scaleX(-1);
+        transform: scaleX(-1);
+        display: none;
+        margin: 30px auto 0;
+        width: fit-content;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        text-align: center;
+    }
+
+/* ===== VIDEO ===== */
+#cameraContainer video {
+    width: 420px;
+    max-width: 100%;
+    border-radius: 10px;
+    border: 3px solid #2d89ef;
+    background: #000;
+}
+
+/* ===== START BUTTON ===== */
+#startBtn {
+    display: none;
+    position: fixed;
+    left: 50%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+    font-size: 15px;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+
+/* ===== STATUS TEXT ===== */
+    #status {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 14px;
+    }
+</style>
+

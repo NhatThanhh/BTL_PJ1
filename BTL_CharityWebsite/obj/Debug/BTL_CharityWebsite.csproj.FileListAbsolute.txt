@@ -1,0 +1,253 @@
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll.config
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.pdb
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.exe
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.exe.config
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.rsp
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.exe
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.exe.config
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.rsp
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.AppContext.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Console.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.IO.Compression.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Net.Http.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Net.Sockets.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.ValueTuple.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Xml.XPath.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.exe
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.exe.config
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.rsp
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Antlr3.Runtime.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Newtonsoft.Json.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Helpers.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Mvc.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Optimization.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Razor.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\WebGrease.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Helpers.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Mvc.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Optimization.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Razor.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Newtonsoft.Json.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Antlr3.Runtime.pdb
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.AssemblyReference.cache
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.CoreCompileInputs.cache
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_Char.20CBE726.Up2Date
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.dll
+C:\Users\thanh\source\repos\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.pdb
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll.config
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\BTL_CharityWebsite.pdb
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.exe
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.exe.config
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csc.rsp
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.exe
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.exe.config
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\csi.rsp
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Collections.Immutable.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Reflection.Metadata.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.exe
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.exe.config
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\vbc.rsp
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe.config
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Antlr3.Runtime.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.Web.Infrastructure.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Newtonsoft.Json.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Helpers.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Mvc.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Optimization.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Razor.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\WebGrease.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Helpers.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Mvc.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Optimization.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.Razor.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Newtonsoft.Json.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Antlr3.Runtime.pdb
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.AssemblyReference.cache
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.CoreCompileInputs.cache
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_Char.20CBE726.Up2Date
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.pdb
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EntityFramework.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EntityFramework.SqlServer.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EntityFramework.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EntityFramework.SqlServer.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Buffers.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Memory.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Numerics.Vectors.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\PagedList.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\PagedList.Mvc.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\PagedList.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\PagedList.Mvc.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EPPlus.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EPPlus.Interfaces.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EPPlus.System.Drawing.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.IO.RecyclableMemoryStream.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Buffers.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.ComponentModel.Annotations.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Drawing.Common.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Memory.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Numerics.Vectors.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\EPPlus.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\Microsoft.IO.RecyclableMemoryStream.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Buffers.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Drawing.Common.pdb
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Drawing.Common.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Memory.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Numerics.Vectors.xml
+E:\Lập trình web\Bài tập lớn\BTL_CharityWebsite\BTL_CharityWebsite\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll.config
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\BTL_CharityWebsite.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\BTL_CharityWebsite.pdb
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csc.exe
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csc.exe.config
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csc.rsp
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csi.exe
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csi.exe.config
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\csi.rsp
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.Managed.Core.targets
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Buffers.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Collections.Immutable.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Memory.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Numerics.Vectors.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Reflection.Metadata.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\vbc.exe
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\vbc.exe.config
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\vbc.rsp
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\roslyn\VBCSCompiler.exe.config
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Antlr3.Runtime.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EntityFramework.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EntityFramework.SqlServer.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EPPlus.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EPPlus.Interfaces.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EPPlus.System.Drawing.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Microsoft.IO.RecyclableMemoryStream.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Microsoft.Web.Infrastructure.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Newtonsoft.Json.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\PagedList.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\PagedList.Mvc.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Buffers.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.ComponentModel.Annotations.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Drawing.Common.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Memory.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Numerics.Vectors.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Runtime.CompilerServices.Unsafe.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Helpers.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Mvc.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Optimization.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Razor.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\WebGrease.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EntityFramework.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EntityFramework.SqlServer.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\EPPlus.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Microsoft.IO.RecyclableMemoryStream.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\PagedList.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\PagedList.Mvc.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Buffers.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Drawing.Common.pdb
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Drawing.Common.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Memory.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Numerics.Vectors.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Runtime.CompilerServices.Unsafe.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Helpers.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Mvc.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Razor.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.Deployment.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.WebPages.Razor.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\System.Web.Optimization.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Newtonsoft.Json.xml
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\bin\Antlr3.Runtime.pdb
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.AssemblyReference.cache
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.csproj.CoreCompileInputs.cache
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\obj\Debug\BTL_Char.20CBE726.Up2Date
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.dll
+E:\Project 1\Charity_Website-master\Charity_Website-master\BTL_CharityWebsite\obj\Debug\BTL_CharityWebsite.pdb

@@ -1,0 +1,174 @@
+﻿@{
+    ViewBag.Title = "Đăng nhập bằng khuôn mặt";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2 style="text-align:center">Đăng nhập bằng khuôn mặt</h2>
+
+<!-- ===== POPUP XIN QUYỀN CAMERA ===== -->
+<div id="cameraPermissionPopup" class="popup">
+    <div class="popup-content">
+        <h3>📷 Cho phép sử dụng camera?</h3>
+        <button id="allowCameraButton">Cho phép</button>
+        <button id="denyCameraButton">Từ chối</button>
+    </div>
+</div>
+
+<!-- ===== KHU VỰC CAMERA ===== -->
+<div style="text-align:center; margin-top:20px;">
+    <video id="video" width="480" height="360" autoplay></video>
+    <canvas id="canvas" style="display:none;"></canvas>
+
+    <br />
+
+    <button id="captureButton" disabled>
+        📸 Chụp ảnh & Đăng nhập
+    </button>
+
+    <div id="status" style="margin-top:10px; font-weight:bold;"></div>
+</div>
+
+<!-- ===== POPUP LỖI ===== -->
+<div id="errorPopup" class="popup" style="display:none;">
+    <div class="popup-content">
+        <h3 id="errorMessage"></h3>
+        <button onclick="closeError()">Đóng</button>
+    </div>
+</div>
+
+@section scripts {
+    <script>
+        const popup = document.getElementById('cameraPermissionPopup');
+        const allowBtn = document.getElementById('allowCameraButton');
+        const denyBtn = document.getElementById('denyCameraButton');
+
+        const video = document.getElementById('video');
+        const canvas = document.getElementById('canvas');
+        const captureBtn = document.getElementById('captureButton');
+        const statusDiv = document.getElementById('status');
+
+        const errorPopup = document.getElementById('errorPopup');
+        const errorMessage = document.getElementById('errorMessage');
+
+        let stream = null;
+
+        // ===== CHO PHÉP CAMERA =====
+        allowBtn.onclick = async () => {
+            popup.style.display = 'none';
+            try {
+                stream = await navigator.mediaDevices.getUserMedia({ video: true });
+                video.srcObject = stream;
+                captureBtn.disabled = false;
+            } catch (err) {
+                showError("Không thể truy cập camera");
+            }
+        };
+
+        // ===== TỪ CHỐI CAMERA =====
+        denyBtn.onclick = () => {
+            popup.style.display = 'none';
+            showError("Bạn đã từ chối quyền sử dụng camera");
+        };
+
+        // ===== CHỤP ẢNH =====
+        captureBtn.onclick = () => {
+            captureBtn.disabled = true;
+            statusDiv.innerText = "⏳ Đang xác thực khuôn mặt...";
+
+            canvas.width = video.videoWidth;
+            canvas.height = video.videoHeight;
+
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(video, 0, 0);
+
+            canvas.toBlob(blob => {
+                const formData = new FormData();
+                formData.append("file", blob, "face_login.jpg");
+
+                sendImage(formData);
+            }, "image/jpeg");
+        };
+
+        // ===== GỬI ẢNH LÊN MVC =====
+        function sendImage(formData) {
+            $.ajax({
+                url: '/User/Face_login',
+                type: 'POST',
+                data: formData,
+                processData: false,
+                contentType: false,
+                success: function (res) {
+                    if (res.success) {
+                        statusDiv.innerText = "✅ Đăng nhập thành công!";
+                        stopCamera();
+                        setTimeout(() => {
+                            window.location.href = res.redirectUrl;
+                        }, 800);
+                    } else {
+                        showError(res.message || "Đăng nhập thất bại");
+                        captureBtn.disabled = false;
+                    }
+                },
+                error: function () {
+                    showError("Lỗi khi gửi ảnh lên server");
+                    captureBtn.disabled = false;
+                }
+            });
+        }
+
+        function stopCamera() {
+            if (stream) {
+                stream.getTracks().forEach(t => t.stop());
+            }
+        }
+
+        function showError(msg) {
+            errorMessage.innerText = "❌ " + msg;
+            errorPopup.style.display = 'flex';
+            statusDiv.innerText = "";
+        }
+
+        function closeError() {
+            errorPopup.style.display = 'none';
+        }
+    </script>
+}
+
+<style>
+    /* ===== POPUP ===== */
+    .popup {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 999;
+    }
+
+    .popup-content {
+        background: #fff;
+        padding: 20px 30px;
+        border-radius: 8px;
+        text-align: center;
+        min-width: 300px;
+    }
+
+    button {
+        padding: 10px 16px;
+        font-size: 15px;
+        margin: 6px;
+        cursor: pointer;
+    }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+    video {
+        transform: scaleX(-1); /* lật gương */
+        border-radius: 10px;
+        border: 2px solid #ddd;
+    }
+</style>

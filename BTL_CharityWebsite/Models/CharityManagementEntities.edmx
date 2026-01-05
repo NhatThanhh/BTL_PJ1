@@ -1,0 +1,605 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="CharityManagementModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="ADMIN">
+          <Key>
+            <PropertyRef Name="UserAdmin" />
+          </Key>
+          <Property Name="UserAdmin" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="PassAdmin" Type="varchar" MaxLength="10" />
+          <Property Name="NameAdmin" Type="nvarchar" MaxLength="100" />
+          <Property Name="EmailAdmin" Type="nvarchar" MaxLength="100" />
+        </EntityType>
+        <EntityType Name="CHIENDICH">
+          <Key>
+            <PropertyRef Name="MaCD" />
+          </Key>
+          <Property Name="MaCD" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TenCD" Type="nvarchar(max)" Nullable="false" />
+          <Property Name="MoTa" Type="nvarchar(max)" />
+          <Property Name="MaQL" Type="int" Nullable="false" />
+          <Property Name="AnhBia" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="TongQuy" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="NgayTao" Type="datetime" />
+        </EntityType>
+        <EntityType Name="CHITIETQUYENGOP">
+          <Key>
+            <PropertyRef Name="MaQG" />
+            <PropertyRef Name="MaCD" />
+          </Key>
+          <Property Name="MaQG" Type="int" Nullable="false" />
+          <Property Name="MaCD" Type="int" Nullable="false" />
+          <Property Name="SoTienQG" Type="decimal" Precision="18" Scale="0" />
+        </EntityType>
+        <EntityType Name="LIENHE">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TenLH" Type="nvarchar" MaxLength="60" />
+          <Property Name="SDTLH" Type="varchar" MaxLength="20" />
+          <Property Name="EmailLH" Type="nvarchar" MaxLength="100" />
+          <Property Name="NgayGui" Type="datetime" />
+        </EntityType>
+        <EntityType Name="NGUOIDUNG">
+          <Key>
+            <PropertyRef Name="MaND" />
+          </Key>
+          <Property Name="MaND" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="TaiKhoan" Type="varchar" MaxLength="50" />
+          <Property Name="MatKhau" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="Email" Type="varchar" MaxLength="100" />
+          <Property Name="SDT" Type="varchar" MaxLength="20" />
+          <Property Name="DiaChi" Type="nvarchar" MaxLength="255" />
+          <Property Name="NgaySinh" Type="datetime" />
+          <Property Name="NgayDangKi" Type="datetime" />
+        </EntityType>
+        <EntityType Name="NGUOIDUNG_EMB">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="MaND" Type="int" Nullable="false" />
+          <Property Name="Embedding" Type="varbinary(max)" Nullable="false" />
+          <Property Name="CreatedDate" Type="datetime" />
+        </EntityType>
+        <EntityType Name="QUANLY">
+          <Key>
+            <PropertyRef Name="MaQL" />
+          </Key>
+          <Property Name="MaQL" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="TenQL" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="EmailQL" Type="nvarchar" MaxLength="100" />
+          <Property Name="SDTQL" Type="varchar" MaxLength="20" />
+          <Property Name="TieuSu" Type="nvarchar(max)" />
+          <Property Name="AnhQL" Type="varchar" MaxLength="50" />
+          <Property Name="ChucVu" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="QUYENGOP">
+          <Key>
+            <PropertyRef Name="MaQG" />
+          </Key>
+          <Property Name="MaQG" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="MaND" Type="int" />
+          <Property Name="SoTien" Type="decimal" Precision="18" Scale="0" />
+          <Property Name="NgayQuyenGop" Type="datetime" />
+        </EntityType>
+        <EntityType Name="sysdiagrams">
+          <Key>
+            <PropertyRef Name="diagram_id" />
+          </Key>
+          <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+          <Property Name="principal_id" Type="int" Nullable="false" />
+          <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="version" Type="int" />
+          <Property Name="definition" Type="varbinary(max)" />
+        </EntityType>
+        <EntityType Name="THUVIEN">
+          <Key>
+            <PropertyRef Name="MaCD" />
+            <PropertyRef Name="MaHA" />
+          </Key>
+          <Property Name="MaCD" Type="int" Nullable="false" />
+          <Property Name="MaHA" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Anh" Type="varchar" MaxLength="50" Nullable="false" />
+          <Property Name="NgayDang" Type="datetime" />
+        </EntityType>
+        <Association Name="FK__CHIENDICH__MaQL__571DF1D5">
+          <End Role="QUANLY" Type="Self.QUANLY" Multiplicity="1" />
+          <End Role="CHIENDICH" Type="Self.CHIENDICH" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="QUANLY">
+              <PropertyRef Name="MaQL" />
+            </Principal>
+            <Dependent Role="CHIENDICH">
+              <PropertyRef Name="MaQL" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__NGUOIDUNG___MaND__1C873BEC">
+          <End Role="NGUOIDUNG" Type="Self.NGUOIDUNG" Multiplicity="1" />
+          <End Role="NGUOIDUNG_EMB" Type="Self.NGUOIDUNG_EMB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="NGUOIDUNG">
+              <PropertyRef Name="MaND" />
+            </Principal>
+            <Dependent Role="NGUOIDUNG_EMB">
+              <PropertyRef Name="MaND" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK__QUYENGOP__MaND__5DCAEF64">
+          <End Role="NGUOIDUNG" Type="Self.NGUOIDUNG" Multiplicity="0..1" />
+          <End Role="QUYENGOP" Type="Self.QUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="NGUOIDUNG">
+              <PropertyRef Name="MaND" />
+            </Principal>
+            <Dependent Role="QUYENGOP">
+              <PropertyRef Name="MaND" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="fk_CD">
+          <End Role="CHIENDICH" Type="Self.CHIENDICH" Multiplicity="1" />
+          <End Role="THUVIEN" Type="Self.THUVIEN" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CHIENDICH">
+              <PropertyRef Name="MaCD" />
+            </Principal>
+            <Dependent Role="THUVIEN">
+              <PropertyRef Name="MaCD" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_ChienDich">
+          <End Role="CHIENDICH" Type="Self.CHIENDICH" Multiplicity="1" />
+          <End Role="CHITIETQUYENGOP" Type="Self.CHITIETQUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CHIENDICH">
+              <PropertyRef Name="MaCD" />
+            </Principal>
+            <Dependent Role="CHITIETQUYENGOP">
+              <PropertyRef Name="MaCD" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_QuyenGop">
+          <End Role="QUYENGOP" Type="Self.QUYENGOP" Multiplicity="1" />
+          <End Role="CHITIETQUYENGOP" Type="Self.CHITIETQUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="QUYENGOP">
+              <PropertyRef Name="MaQG" />
+            </Principal>
+            <Dependent Role="CHITIETQUYENGOP">
+              <PropertyRef Name="MaQG" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="sp_QuyenGopTheoThang" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <EntityContainer Name="CharityManagementModelStoreContainer">
+          <EntitySet Name="ADMIN" EntityType="Self.ADMIN" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="CHIENDICH" EntityType="Self.CHIENDICH" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="CHITIETQUYENGOP" EntityType="Self.CHITIETQUYENGOP" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="LIENHE" EntityType="Self.LIENHE" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="NGUOIDUNG" EntityType="Self.NGUOIDUNG" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="NGUOIDUNG_EMB" EntityType="Self.NGUOIDUNG_EMB" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="QUANLY" EntityType="Self.QUANLY" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="QUYENGOP" EntityType="Self.QUYENGOP" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="THUVIEN" EntityType="Self.THUVIEN" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK__CHIENDICH__MaQL__571DF1D5" Association="Self.FK__CHIENDICH__MaQL__571DF1D5">
+            <End Role="QUANLY" EntitySet="QUANLY" />
+            <End Role="CHIENDICH" EntitySet="CHIENDICH" />
+          </AssociationSet>
+          <AssociationSet Name="FK__NGUOIDUNG___MaND__1C873BEC" Association="Self.FK__NGUOIDUNG___MaND__1C873BEC">
+            <End Role="NGUOIDUNG" EntitySet="NGUOIDUNG" />
+            <End Role="NGUOIDUNG_EMB" EntitySet="NGUOIDUNG_EMB" />
+          </AssociationSet>
+          <AssociationSet Name="FK__QUYENGOP__MaND__5DCAEF64" Association="Self.FK__QUYENGOP__MaND__5DCAEF64">
+            <End Role="NGUOIDUNG" EntitySet="NGUOIDUNG" />
+            <End Role="QUYENGOP" EntitySet="QUYENGOP" />
+          </AssociationSet>
+          <AssociationSet Name="fk_CD" Association="Self.fk_CD">
+            <End Role="CHIENDICH" EntitySet="CHIENDICH" />
+            <End Role="THUVIEN" EntitySet="THUVIEN" />
+          </AssociationSet>
+          <AssociationSet Name="FK_ChienDich" Association="Self.FK_ChienDich">
+            <End Role="CHIENDICH" EntitySet="CHIENDICH" />
+            <End Role="CHITIETQUYENGOP" EntitySet="CHITIETQUYENGOP" />
+          </AssociationSet>
+          <AssociationSet Name="FK_QuyenGop" Association="Self.FK_QuyenGop">
+            <End Role="QUYENGOP" EntitySet="QUYENGOP" />
+            <End Role="CHITIETQUYENGOP" EntitySet="CHITIETQUYENGOP" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="CharityManagementModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="CHIENDICH">
+          <Key>
+            <PropertyRef Name="MaCD" />
+          </Key>
+          <Property Name="MaCD" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TenCD" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="MoTa" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="MaQL" Type="Int32" Nullable="false" />
+          <Property Name="AnhBia" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="TongQuy" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="NgayTao" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="QUANLY" Relationship="Self.FK__CHIENDICH__MaQL__571DF1D5" FromRole="CHIENDICH" ToRole="QUANLY" />
+          <NavigationProperty Name="CHITIETQUYENGOPs" Relationship="CharityManagementModel.FK_ChienDich" FromRole="CHIENDICH" ToRole="CHITIETQUYENGOP" />
+          <NavigationProperty Name="THUVIENs" Relationship="CharityManagementModel.fk_CD" FromRole="CHIENDICH" ToRole="THUVIEN" />
+        </EntityType>
+        <EntityType Name="QUANLY">
+          <Key>
+            <PropertyRef Name="MaQL" />
+          </Key>
+          <Property Name="MaQL" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TenQL" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="EmailQL" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="SDTQL" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="TieuSu" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+          <Property Name="AnhQL" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="CHIENDICHes" Relationship="Self.FK__CHIENDICH__MaQL__571DF1D5" FromRole="QUANLY" ToRole="CHIENDICH" />
+          <Property Name="ChucVu" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <Association Name="FK__CHIENDICH__MaQL__571DF1D5">
+          <End Role="QUANLY" Type="Self.QUANLY" Multiplicity="1" />
+          <End Role="CHIENDICH" Type="Self.CHIENDICH" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="QUANLY">
+              <PropertyRef Name="MaQL" />
+            </Principal>
+            <Dependent Role="CHIENDICH">
+              <PropertyRef Name="MaQL" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="CharityManagementEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="CHIENDICHes" EntityType="Self.CHIENDICH" />
+          <EntitySet Name="QUANLies" EntityType="Self.QUANLY" />
+          <AssociationSet Name="FK__CHIENDICH__MaQL__571DF1D5" Association="Self.FK__CHIENDICH__MaQL__571DF1D5">
+            <End Role="QUANLY" EntitySet="QUANLies" />
+            <End Role="CHIENDICH" EntitySet="CHIENDICHes" />
+          </AssociationSet>
+          <EntitySet Name="CHITIETQUYENGOPs" EntityType="CharityManagementModel.CHITIETQUYENGOP" />
+          <AssociationSet Name="FK_ChienDich" Association="CharityManagementModel.FK_ChienDich">
+            <End Role="CHIENDICH" EntitySet="CHIENDICHes" />
+            <End Role="CHITIETQUYENGOP" EntitySet="CHITIETQUYENGOPs" />
+          </AssociationSet>
+          <EntitySet Name="QUYENGOPs" EntityType="CharityManagementModel.QUYENGOP" />
+          <AssociationSet Name="FK_QuyenGop" Association="CharityManagementModel.FK_QuyenGop">
+            <End Role="QUYENGOP" EntitySet="QUYENGOPs" />
+            <End Role="CHITIETQUYENGOP" EntitySet="CHITIETQUYENGOPs" />
+          </AssociationSet>
+          <EntitySet Name="NGUOIDUNGs" EntityType="CharityManagementModel.NGUOIDUNG" />
+          <AssociationSet Name="FK__QUYENGOP__MaND__5DCAEF64" Association="CharityManagementModel.FK__QUYENGOP__MaND__5DCAEF64">
+            <End Role="NGUOIDUNG" EntitySet="NGUOIDUNGs" />
+            <End Role="QUYENGOP" EntitySet="QUYENGOPs" />
+          </AssociationSet>
+          <EntitySet Name="THUVIENs" EntityType="CharityManagementModel.THUVIEN" />
+          <AssociationSet Name="fk_CD" Association="CharityManagementModel.fk_CD">
+            <End Role="CHIENDICH" EntitySet="CHIENDICHes" />
+            <End Role="THUVIEN" EntitySet="THUVIENs" />
+          </AssociationSet>
+          <EntitySet Name="ADMINs" EntityType="CharityManagementModel.ADMIN" />
+          <FunctionImport Name="sp_QuyenGopTheoThang" ReturnType="Collection(CharityManagementModel.sp_QuyenGopTheoThang_Result)" />
+          <EntitySet Name="LIENHEs" EntityType="CharityManagementModel.LIENHE" />
+          <EntitySet Name="NGUOIDUNG_EMB" EntityType="CharityManagementModel.NGUOIDUNG_EMB" />
+          <EntitySet Name="sysdiagrams" EntityType="CharityManagementModel.sysdiagram" />
+          <AssociationSet Name="FK__NGUOIDUNG___MaND__1C873BEC" Association="CharityManagementModel.FK__NGUOIDUNG___MaND__1C873BEC">
+            <End Role="NGUOIDUNG" EntitySet="NGUOIDUNGs" />
+            <End Role="NGUOIDUNG_EMB" EntitySet="NGUOIDUNG_EMB" />
+          </AssociationSet>
+        </EntityContainer>
+        <EntityType Name="CHITIETQUYENGOP">
+          <Key>
+            <PropertyRef Name="MaQG" />
+            <PropertyRef Name="MaCD" />
+          </Key>
+          <Property Name="MaQG" Type="Int32" Nullable="false" />
+          <Property Name="MaCD" Type="Int32" Nullable="false" />
+          <Property Name="SoTienQG" Type="Decimal" Precision="18" Scale="0" />
+          <NavigationProperty Name="CHIENDICH" Relationship="CharityManagementModel.FK_ChienDich" FromRole="CHITIETQUYENGOP" ToRole="CHIENDICH" />
+          <NavigationProperty Name="QUYENGOP" Relationship="CharityManagementModel.FK_QuyenGop" FromRole="CHITIETQUYENGOP" ToRole="QUYENGOP" />
+        </EntityType>
+        <Association Name="FK_ChienDich">
+          <End Type="CharityManagementModel.CHIENDICH" Role="CHIENDICH" Multiplicity="1" />
+          <End Type="CharityManagementModel.CHITIETQUYENGOP" Role="CHITIETQUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CHIENDICH">
+              <PropertyRef Name="MaCD" />
+            </Principal>
+            <Dependent Role="CHITIETQUYENGOP">
+              <PropertyRef Name="MaCD" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="QUYENGOP">
+          <Key>
+            <PropertyRef Name="MaQG" />
+          </Key>
+          <Property Name="MaQG" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="MaND" Type="Int32" />
+          <Property Name="SoTien" Type="Decimal" Precision="18" Scale="0" />
+          <Property Name="NgayQuyenGop" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="CHITIETQUYENGOPs" Relationship="CharityManagementModel.FK_QuyenGop" FromRole="QUYENGOP" ToRole="CHITIETQUYENGOP" />
+          <NavigationProperty Name="NGUOIDUNG" Relationship="CharityManagementModel.FK__QUYENGOP__MaND__5DCAEF64" FromRole="QUYENGOP" ToRole="NGUOIDUNG" />
+        </EntityType>
+        <Association Name="FK_QuyenGop">
+          <End Type="CharityManagementModel.QUYENGOP" Role="QUYENGOP" Multiplicity="1" />
+          <End Type="CharityManagementModel.CHITIETQUYENGOP" Role="CHITIETQUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="QUYENGOP">
+              <PropertyRef Name="MaQG" />
+            </Principal>
+            <Dependent Role="CHITIETQUYENGOP">
+              <PropertyRef Name="MaQG" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="NGUOIDUNG">
+          <Key>
+            <PropertyRef Name="MaND" />
+          </Key>
+          <Property Name="MaND" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="HoTen" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="TaiKhoan" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="MatKhau" Type="String" Nullable="false" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="SDT" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="DiaChi" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+          <Property Name="NgaySinh" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="QUYENGOPs" Relationship="CharityManagementModel.FK__QUYENGOP__MaND__5DCAEF64" FromRole="NGUOIDUNG" ToRole="QUYENGOP" />
+          <Property Name="NgayDangKi" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="NGUOIDUNG_EMB" Relationship="CharityManagementModel.FK__NGUOIDUNG___MaND__1C873BEC" FromRole="NGUOIDUNG" ToRole="NGUOIDUNG_EMB" />
+        </EntityType>
+        <Association Name="FK__QUYENGOP__MaND__5DCAEF64">
+          <End Type="CharityManagementModel.NGUOIDUNG" Role="NGUOIDUNG" Multiplicity="0..1" />
+          <End Type="CharityManagementModel.QUYENGOP" Role="QUYENGOP" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="NGUOIDUNG">
+              <PropertyRef Name="MaND" />
+            </Principal>
+            <Dependent Role="QUYENGOP">
+              <PropertyRef Name="MaND" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="THUVIEN">
+          <Key>
+            <PropertyRef Name="MaCD" />
+            <PropertyRef Name="MaHA" />
+          </Key>
+          <Property Name="MaCD" Type="Int32" Nullable="false" />
+          <Property Name="MaHA" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Anh" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="NgayDang" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="CHIENDICH" Relationship="CharityManagementModel.fk_CD" FromRole="THUVIEN" ToRole="CHIENDICH" />
+        </EntityType>
+        <Association Name="fk_CD">
+          <End Type="CharityManagementModel.CHIENDICH" Role="CHIENDICH" Multiplicity="1" />
+          <End Type="CharityManagementModel.THUVIEN" Role="THUVIEN" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="CHIENDICH">
+              <PropertyRef Name="MaCD" />
+            </Principal>
+            <Dependent Role="THUVIEN">
+              <PropertyRef Name="MaCD" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityType Name="ADMIN">
+          <Key>
+            <PropertyRef Name="UserAdmin" />
+          </Key>
+          <Property Name="UserAdmin" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="PassAdmin" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+          <Property Name="NameAdmin" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="EmailAdmin" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <ComplexType Name="sp_QuyenGopTheoThang_Result">
+          <Property Type="Int32" Name="Nam" Nullable="true" />
+          <Property Type="Int32" Name="Thang" Nullable="true" />
+          <Property Type="Int32" Name="SoLuotQuyenGop" Nullable="true" />
+        </ComplexType>
+        <EntityType Name="LIENHE">
+          <Key>
+            <PropertyRef Name="ID" />
+          </Key>
+          <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="TenLH" Type="String" MaxLength="60" FixedLength="false" Unicode="true" />
+          <Property Name="SDTLH" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="EmailLH" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="NgayGui" Type="DateTime" Precision="3" />
+        </EntityType>
+        <EntityType Name="NGUOIDUNG_EMB">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="MaND" Type="Int32" Nullable="false" />
+          <Property Name="Embedding" Type="Binary" Nullable="false" MaxLength="Max" FixedLength="false" />
+          <Property Name="CreatedDate" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="NGUOIDUNG" Relationship="CharityManagementModel.FK__NGUOIDUNG___MaND__1C873BEC" FromRole="NGUOIDUNG_EMB" ToRole="NGUOIDUNG" />
+        </EntityType>
+        <EntityType Name="sysdiagram">
+          <Key>
+            <PropertyRef Name="diagram_id" />
+          </Key>
+          <Property Name="name" Type="String" Nullable="false" MaxLength="128" FixedLength="false" Unicode="true" />
+          <Property Name="principal_id" Type="Int32" Nullable="false" />
+          <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="version" Type="Int32" />
+          <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+        </EntityType>
+        <Association Name="FK__NGUOIDUNG___MaND__1C873BEC">
+          <End Type="CharityManagementModel.NGUOIDUNG" Role="NGUOIDUNG" Multiplicity="1" />
+          <End Type="CharityManagementModel.NGUOIDUNG_EMB" Role="NGUOIDUNG_EMB" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="NGUOIDUNG">
+              <PropertyRef Name="MaND" />
+            </Principal>
+            <Dependent Role="NGUOIDUNG_EMB">
+              <PropertyRef Name="MaND" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="CharityManagementModelStoreContainer" CdmEntityContainer="CharityManagementEntities">
+          <EntitySetMapping Name="CHIENDICHes">
+            <EntityTypeMapping TypeName="CharityManagementModel.CHIENDICH">
+              <MappingFragment StoreEntitySet="CHIENDICH">
+                <ScalarProperty Name="MaCD" ColumnName="MaCD" />
+                <ScalarProperty Name="TenCD" ColumnName="TenCD" />
+                <ScalarProperty Name="MoTa" ColumnName="MoTa" />
+                <ScalarProperty Name="MaQL" ColumnName="MaQL" />
+                <ScalarProperty Name="AnhBia" ColumnName="AnhBia" />
+                <ScalarProperty Name="TongQuy" ColumnName="TongQuy" />
+                <ScalarProperty Name="NgayTao" ColumnName="NgayTao" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="QUANLies">
+            <EntityTypeMapping TypeName="CharityManagementModel.QUANLY">
+              <MappingFragment StoreEntitySet="QUANLY">
+                <ScalarProperty Name="ChucVu" ColumnName="ChucVu" />
+                <ScalarProperty Name="MaQL" ColumnName="MaQL" />
+                <ScalarProperty Name="TenQL" ColumnName="TenQL" />
+                <ScalarProperty Name="EmailQL" ColumnName="EmailQL" />
+                <ScalarProperty Name="SDTQL" ColumnName="SDTQL" />
+                <ScalarProperty Name="TieuSu" ColumnName="TieuSu" />
+                <ScalarProperty Name="AnhQL" ColumnName="AnhQL" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="CHITIETQUYENGOPs">
+            <EntityTypeMapping TypeName="CharityManagementModel.CHITIETQUYENGOP">
+              <MappingFragment StoreEntitySet="CHITIETQUYENGOP">
+                <ScalarProperty Name="SoTienQG" ColumnName="SoTienQG" />
+                <ScalarProperty Name="MaCD" ColumnName="MaCD" />
+                <ScalarProperty Name="MaQG" ColumnName="MaQG" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="QUYENGOPs">
+            <EntityTypeMapping TypeName="CharityManagementModel.QUYENGOP">
+              <MappingFragment StoreEntitySet="QUYENGOP">
+                <ScalarProperty Name="NgayQuyenGop" ColumnName="NgayQuyenGop" />
+                <ScalarProperty Name="SoTien" ColumnName="SoTien" />
+                <ScalarProperty Name="MaND" ColumnName="MaND" />
+                <ScalarProperty Name="MaQG" ColumnName="MaQG" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="NGUOIDUNGs">
+            <EntityTypeMapping TypeName="CharityManagementModel.NGUOIDUNG">
+              <MappingFragment StoreEntitySet="NGUOIDUNG">
+                <ScalarProperty Name="NgayDangKi" ColumnName="NgayDangKi" />
+                <ScalarProperty Name="NgaySinh" ColumnName="NgaySinh" />
+                <ScalarProperty Name="DiaChi" ColumnName="DiaChi" />
+                <ScalarProperty Name="SDT" ColumnName="SDT" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="MatKhau" ColumnName="MatKhau" />
+                <ScalarProperty Name="TaiKhoan" ColumnName="TaiKhoan" />
+                <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+                <ScalarProperty Name="MaND" ColumnName="MaND" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="THUVIENs">
+            <EntityTypeMapping TypeName="CharityManagementModel.THUVIEN">
+              <MappingFragment StoreEntitySet="THUVIEN">
+                <ScalarProperty Name="NgayDang" ColumnName="NgayDang" />
+                <ScalarProperty Name="Anh" ColumnName="Anh" />
+                <ScalarProperty Name="MaHA" ColumnName="MaHA" />
+                <ScalarProperty Name="MaCD" ColumnName="MaCD" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="ADMINs">
+            <EntityTypeMapping TypeName="CharityManagementModel.ADMIN">
+              <MappingFragment StoreEntitySet="ADMIN">
+                <ScalarProperty Name="EmailAdmin" ColumnName="EmailAdmin" />
+                <ScalarProperty Name="NameAdmin" ColumnName="NameAdmin" />
+                <ScalarProperty Name="PassAdmin" ColumnName="PassAdmin" />
+                <ScalarProperty Name="UserAdmin" ColumnName="UserAdmin" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="sp_QuyenGopTheoThang" FunctionName="CharityManagementModel.Store.sp_QuyenGopTheoThang">
+            <ResultMapping>
+              <ComplexTypeMapping TypeName="CharityManagementModel.sp_QuyenGopTheoThang_Result">
+                <ScalarProperty Name="Nam" ColumnName="Nam" />
+                <ScalarProperty Name="Thang" ColumnName="Thang" />
+                <ScalarProperty Name="SoLuotQuyenGop" ColumnName="SoLuotQuyenGop" />
+              </ComplexTypeMapping>
+            </ResultMapping>
+          </FunctionImportMapping>
+          <EntitySetMapping Name="LIENHEs">
+            <EntityTypeMapping TypeName="CharityManagementModel.LIENHE">
+              <MappingFragment StoreEntitySet="LIENHE">
+                <ScalarProperty Name="NgayGui" ColumnName="NgayGui" />
+                <ScalarProperty Name="EmailLH" ColumnName="EmailLH" />
+                <ScalarProperty Name="SDTLH" ColumnName="SDTLH" />
+                <ScalarProperty Name="TenLH" ColumnName="TenLH" />
+                <ScalarProperty Name="ID" ColumnName="ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="NGUOIDUNG_EMB">
+            <EntityTypeMapping TypeName="CharityManagementModel.NGUOIDUNG_EMB">
+              <MappingFragment StoreEntitySet="NGUOIDUNG_EMB">
+                <ScalarProperty Name="CreatedDate" ColumnName="CreatedDate" />
+                <ScalarProperty Name="Embedding" ColumnName="Embedding" />
+                <ScalarProperty Name="MaND" ColumnName="MaND" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="sysdiagrams">
+            <EntityTypeMapping TypeName="CharityManagementModel.sysdiagram">
+              <MappingFragment StoreEntitySet="sysdiagrams">
+                <ScalarProperty Name="definition" ColumnName="definition" />
+                <ScalarProperty Name="version" ColumnName="version" />
+                <ScalarProperty Name="diagram_id" ColumnName="diagram_id" />
+                <ScalarProperty Name="principal_id" ColumnName="principal_id" />
+                <ScalarProperty Name="name" ColumnName="name" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
